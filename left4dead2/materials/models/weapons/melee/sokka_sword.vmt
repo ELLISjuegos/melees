@@ -1,0 +1,12 @@
+VertexLitGeneric
+{
+$baseTexture "models\Weapons\melee/sokka_sword"
+$bumpmap "models\Weapons\melee/sokka_sword_normal"
+
+
+$phong 1
+$phongboost 3
+$phongexponent 1
+
+
+}
