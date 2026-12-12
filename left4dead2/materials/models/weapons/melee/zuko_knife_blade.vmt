@@ -1,0 +1,31 @@
+VertexLitGeneric
+{
+$baseTexture	"models\Weapons\melee/zuko_knife"
+$bumpmap	"models\Weapons\melee/zuko_knife_blade_normal"
+
+$surfaceprop 	"metal"
+
+$normalmapalphaenvmapmask "1"
+
+$envmap env_cubemap
+$envmaptint "[0.5 0.5 0.5]"
+
+$detail "models/infected/hunter/hunter_01_detail.vtf"
+$detailscale "2.5"
+$detailblendfactor .001 
+$detailblendmode 0
+$detailAmount 0
+Proxies
+{
+BloodyHands
+{
+resultVar $detailAmount
+}
+Equals
+{
+srcVar1 $detailAmount
+resultVar $detailblendfactor
+}
+}
+
+}
