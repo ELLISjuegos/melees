@@ -1,0 +1,31 @@
+VertexLitGeneric
+{
+$baseTexture "models\Weapons\melee/sokka_sword"
+$bumpmap "models\Weapons\melee/sokka_sword_normal"
+
+
+$normalmapalphaenvmapmask 1
+
+
+$envmap env_cubemap
+$envmaptint "[0.2 0.2 0.3]"
+
+
+$detail "models/infected/hunter/hunter_01_detail.vtf"
+$detailscale "1.75"
+$detailblendfactor .001 
+$detailblendmode 0
+$detailAmount 0
+Proxies
+{
+BloodyHands
+{
+resultVar $detailAmount
+}
+Equals
+{
+srcVar1 $detailAmount
+resultVar $detailblendfactor
+}
+}
+}
